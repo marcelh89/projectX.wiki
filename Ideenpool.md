@@ -1,5 +1,3 @@
-# Ideenpool
-
 ### Remember Me Portal
 - alla Oma erzähl doch mal … mit Video / Photo / Musik
 - vllt ne Art Stammbaum
