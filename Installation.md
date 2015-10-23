@@ -21,3 +21,7 @@
 
 
 [Ref](https://gist.github.com/wdullaer/f1af16bd7e970389bad3)
+
+
+### Install virtualenv with python3
+        virtualenv -p /usr/bin/python3.4 projextx
