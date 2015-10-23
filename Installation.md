@@ -25,3 +25,6 @@
 
 ### Install virtualenv with python3
         virtualenv -p /usr/bin/python3.4 projextx
+
+### python 3.5  Ubuntu 1504
+https://askubuntu.com/questions/682869/install-python-3-5-on-vivid-using-apt-get
